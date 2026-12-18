@@ -1,11 +1,13 @@
 {
   "export_version": 1,
   "format": "wifilt-git-1",
-  "exported_at": "2026-12-09T07:28:43.538Z",
+  "exported_at": "2026-12-18T13:28:45.881Z",
   "stores": {
     "logs": [
       {"contestName":"20261007-TESTOVACI","createdAtUtc":"2026-10-07T06:10:58.370Z","cwAbbrev":true,"defaultExchange":"","id":"2026-10-07-20261007TESTOVACI","myLocator":"JO60UB","nextQsoNumber":8,"stationCall":"OK3KW","updatedAtUtc":"2026-12-09T07:28:38.404Z"},
-      {"contestName":"20261218-OK-DX-RTTY","createdAtUtc":"2026-12-09T07:26:08.729Z","cwAbbrev":true,"defaultExchange":"15","id":"2026-12-09-20261218OKDXRTTY","myLocator":"JO60OK","nextQsoNumber":1,"stationCall":"OK3KW","updatedAtUtc":"2026-12-09T07:26:08.729Z"}
+      {"contestName":"20261218-OK-DX-RTTY","createdAtUtc":"2026-12-09T07:26:08.729Z","cwAbbrev":true,"defaultExchange":"15","id":"2026-12-09-20261218OKDXRTTY","myLocator":"JO60OK","nextQsoNumber":1,"stationCall":"OK3KW","updatedAtUtc":"2026-12-09T07:26:08.729Z"},
+      {"contestName":"20261213-","createdAtUtc":"2026-12-13T09:24:33.076Z","cwAbbrev":true,"defaultExchange":"","id":"2026-12-13-20261213","myLocator":"JO60","nextQsoNumber":1,"stationCall":"OK3KW","updatedAtUtc":"2026-12-13T09:24:33.076Z"},
+      {"contestName":"20261218-","createdAtUtc":"2026-12-18T13:26:49.514Z","cwAbbrev":true,"defaultExchange":"","id":"2026-12-18-20261218","myLocator":"JO60","nextQsoNumber":1,"stationCall":"OK3KW","updatedAtUtc":"2026-12-18T13:26:49.514Z"}
     ],
     "qso": [
       {"bandClass":"HF","call":"K3LR","createdAtUtc":"2026-10-07T06:11:57.837Z","dxcc":{"azimuthDeg":310,"continent":"NA","country":"USA","cqZone":5,"ituZone":6,"latitude":37.5,"longitude":-98,"mainPrefix":"K","qrbKm":8210,"utcOffset":5},"exchangeReceived":"","frequencyDisplay":"14.023.32","frequencyHz":14023320,"id":"2a1230f9-e311-4b3f-8809-394537b517e1:1","locatorReceived":"","logId":"2026-10-07-20261007TESTOVACI","mode":"CW","note":"","qsoDateUtc":"2026-10-07","qsoNumber":1,"rstReceived":"599","rstSent":"599","source_device_id":"2a1230f9-e311-4b3f-8809-394537b517e1","source_seq":1,"timeOnUtc":"06:11","timestampUtc":"2026-10-07T06:11:57.836Z","trx":"IC-7300"},
@@ -18,5 +20,7 @@
     ],
     "devices": []
   },
-  "deleted_logs": []
+  "deleted_logs": [
+    {"deletedAtUtc":"2026-12-13T09:23:49.184Z","id":"2026-12-12-20261212"}
+  ]
 }
